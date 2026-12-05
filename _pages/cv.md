@@ -162,6 +162,7 @@ Academic Services
    * [中国交通运输协会](https://www.cctaw.cn/) 
       * 青年科技工作者工作委员会委员 (2021.10~2025.10,第六届) 
    * IEEE Membership, Member
+   * Asia Pacific Industrial Engineering and Management Systems, Board Member
    * Belt and Road Global Research Network (B&R-GRN), Member   
    * [Korean Operations Research and Management Science Society](http://www.korms.or.kr), Regular Member 
    
